@@ -1,0 +1,289 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#fcf9ef"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20148%20132%22%20width%3D%2245%22%20height%3D%2240%22%20fill%3D%22none%22%20stroke%3D%22%23035941%22%20stroke-width%3D%229%22%20stroke-linejoin%3D%22round%22%20aria-hidden%3D%22true%22%3E%3Cpath%20d%3D%22M36%2044Q22%2036%2018%2013C35%2012%2051%2017%2058%2026C70%2023%2080%2023%2091%2026C101%2016%20108%2012%20130%2013Q126%2036%20112%2044C150%2089%20122%20121%2074%20121S-2%2089%2036%2044Z%22/%3E%3Cellipse%20cx%3D%2274%22%20cy%3D%2287%22%20rx%3D%2228%22%20ry%3D%2218%22%20fill%3D%22%23035941%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M64.5%2082v9m19-9v9%22%20stroke%3D%22%23fcf8ec%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M45%2052l15%206m28%200%2015-6%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E%0A"><title>고객지원 · 콤보삼겹살</title><style>:root{--ink:#152e27;--gr:#035941;--red:#ad341d;--bg:#fcf9ef;--muted:#52635a;--line:#c8cbbf;--paper:#fffdf7;--tint:#e7efe2;color-scheme:light;scroll-padding-top:18px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.72 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-wrap:anywhere;-webkit-text-size-adjust:100%;text-rendering:optimizeLegibility}
+:lang(ko){word-break:keep-all;letter-spacing:-.028em}
+:lang(ja),:lang(zh){line-break:strict}
+body:before{content:"";display:block;height:7px;background:linear-gradient(90deg,var(--gr) 0 78%,#efab32 78% 87%,#ca3a23 87%)}
+[hidden]{display:none!important}
+h1,h2,h3,p,dl,dd{margin:0}h1,h2,h3,.brand,summary{line-height:1.24;text-wrap:balance}
+a{color:var(--gr);text-underline-offset:.21em;text-decoration-thickness:1px}
+a:hover{color:var(--red)}a:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #b0391e;outline-offset:4px}
+.frame{width:min(1100px,90vw);margin:auto}
+header,.switch,.brand,.foot,.inline,.mail,.out,.nav,.links{display:flex;align-items:center}
+header{min-height:92px;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line)}
+.brand{gap:11px;font-weight:850;font-size:clamp(19px,2.18vw,26px);letter-spacing:-.051em;color:var(--gr)}
+.brand svg{flex:none}
+.switch{gap:8px;position:relative;color:var(--gr);flex:none}
+.switch svg{width:19px;position:absolute;left:11px;pointer-events:none}
+select{appearance:none;background:transparent;border:1px solid #95ae9e;border-radius:24px;color:var(--ink);font-family:inherit;font-weight:600;font-size:15px;min-height:44px;padding:0 29px 0 38px;cursor:pointer}
+.switch:after{content:"";width:6px;height:6px;display:block;position:absolute;right:14px;top:16px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:rotate(45deg);pointer-events:none}
+.hero{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:51px 0 43px}
+.hero div{max-width:730px;min-width:0}h1{font-size:clamp(36px,4.8vw,57px);letter-spacing:-.054em;font-weight:835}
+.eyebrow{color:var(--red);font-weight:720;font-size:15px;display:block;letter-spacing:.01em;margin-bottom:9px}
+.grill{flex:0 0 29%;width:29%;max-width:296px}
+.hero p{margin-top:17px;font-size:18px;line-height:1.67;color:#33483d;max-width:39em;text-wrap:pretty}
+.mail{gap:10px;font-size:clamp(19px,2.4vw,27px);line-height:1.38;font-weight:720;letter-spacing:-.028em;margin-top:21px;width:fit-content}
+.mail svg{flex:none;width:1.05em}
+.inline{font-size:15px;gap:7px 14px;flex-wrap:wrap;margin-top:16px;color:var(--muted)}
+.out{gap:6px;text-decoration:none;font-weight:650;width:fit-content;line-height:1.54}
+.out:after{content:"↗";font-size:.92em;line-height:1}
+.links{flex-wrap:wrap;gap:10px 22px;font-size:15px;margin-top:17px}
+.body{display:grid;grid-template-columns:26% minmax(0,1fr);gap:7%;padding-bottom:63px}
+.body>aside{align-self:start;position:sticky;top:20px}
+aside h2,article h2{border-top:2px solid var(--gr);padding-top:24px;margin:0 0 18px;font-size:clamp(23px,2.2vw,28px);font-weight:780;letter-spacing:-.042em}
+aside h2{font-size:20px}
+aside .next{color:var(--gr);font-weight:750;display:inline-block;margin-top:24px}
+.nav{flex-direction:column;align-items:stretch}
+.nav a{border-bottom:1px solid var(--line);padding:12px 0;text-decoration:none;color:var(--ink);display:flex;align-items:baseline;line-height:1.52;gap:10px;font-size:16px}
+.nav a:hover{color:var(--red)}
+.nav b,article h2 b{font-variant-numeric:tabular-nums;letter-spacing:0;color:var(--red);font-size:14px;font-weight:750}
+article h2 b{margin-right:13px;font-size:.73em;vertical-align:2px}
+article section+section{margin-top:40px}
+article p+p{margin-top:13px}
+table{width:100%;border-spacing:0;table-layout:fixed;font-size:16px;text-align:left;margin:21px 0;border-top:1px solid #97a59b}
+th,td{vertical-align:top;border-bottom:1px solid var(--line);padding:15px 14px}
+th{width:26%;background:var(--tint);color:#174d39;font-weight:740}td{background:var(--paper)}
+td a{display:inline-block}
+.contact{border-top:2px solid var(--gr);padding:24px 0 8px}
+.contact h2{padding:0;border:0;margin-bottom:10px}
+.contact .mail{font-size:21px;margin:14px 0}.contact p{color:var(--muted)}
+.faq{border-top:2px solid var(--gr);display:grid;grid-template-columns:26% minmax(0,1fr);gap:7%;padding-bottom:55px}
+.faq h2{font-size:clamp(23px,2.5vw,30px);font-weight:790;letter-spacing:-.045em;padding-top:27px}
+.questions{min-width:0}
+details{border-bottom:1px solid var(--line)}summary{list-style:none;position:relative;cursor:pointer;font-size:19px;font-weight:685;padding:26px 38px 26px 0;line-height:1.5;text-wrap:pretty}
+summary::-webkit-details-marker{display:none}
+summary:before,summary:after{position:absolute;right:3px;top:calc(50% - 1px);content:"";background:var(--gr);height:2px;width:15px}
+summary:after{transform:rotate(90deg)}details[open] summary:after{display:none}summary:hover,details[open] summary{color:var(--gr)}
+.answer{padding:0 29px 23px 0;color:#384b41;margin-top:-9px}
+.answer a{margin-top:10px}
+.foot{justify-content:space-between;gap:14px 32px;flex-wrap:wrap;border-top:1px solid var(--line);padding:24px 0 48px;font-size:15px}
+.foot span{color:var(--muted);margin-right:auto}.foot a{font-weight:650}
+@media(max-width:800px){
+.frame{width:calc(100% - 44px)}header{min-height:76px}
+.hero{padding:34px 0 32px;gap:14px}.hero p{font-size:16px}
+.body,.faq{display:block}.body>aside{position:static;margin-bottom:26px}aside h2{margin:0;padding:18px 0 10px;font-size:18px}
+.nav{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}.nav a{font-size:15px;padding:10px 0}.nav b{font-size:12px}
+aside .next{display:none}article h2{padding-top:18px}
+.faq h2{padding:20px 0 8px}summary{font-size:17px;padding:19px 30px 19px 0}.answer{padding-right:6px;font-size:16px;margin-top:-3px}
+.contact .mail{font-size:19px}.body,.faq{padding-bottom:36px}
+}
+@media(max-width:600px){
+body{font-size:16px}.frame{width:calc(100% - 38px)}.brand{font-size:18px;gap:7px}.brand svg{width:35px;height:33px}
+select{font-size:16px;min-height:43px;padding:0 25px 0 11px}.switch svg{display:none}.switch:after{right:11px}
+header{gap:7px}h1{font-size:clamp(31px,8.4vw,42px)}
+.hero{display:block;position:relative;padding-top:28px}.hero p{margin-top:16px}.hero .mail{margin-top:18px}
+.grill{position:absolute;top:10px;right:-2px;width:105px}.policy .grill{display:none}.support h1{max-width:calc(100% - 94px)}
+.inline{font-size:14px;gap:3px 14px}.nav{display:flex}.nav a{padding:10px 0}.links{display:block}.links a+a{margin-top:12px}
+table,tbody,tr,td,th{display:block;width:100%}th{padding:9px 12px;border-bottom:0}td{padding:10px 12px 15px}
+.foot{gap:12px 24px}.foot span{width:100%}.faq h2{font-size:22px}.eyebrow{font-size:14px}
+}
+@media(max-width:365px){.grill{width:78px;top:19px}.brand{font-size:16px}.brand svg{width:29px}.frame{width:calc(100% - 30px)}.mail{font-size:17px}.support h1{max-width:calc(100% - 72px)}}
+@media print{.switch,.nav,aside,.grill,.foot a{display:none}.body,.faq{display:block}body{font-size:11pt;background:white}h2,summary{break-after:avoid}tr,details{break-inside:avoid}.frame{width:100%}}
+</style></head><body><noscript><style>.switch{display:none}</style><nav class="frame"><a href="#ko" lang="ko">한국어</a> · <a href="#en" lang="en">English</a> · <a href="#ja" lang="ja">日本語</a> · <a href="#zh-Hans" lang="zh-Hans">简体中文</a> · <a href="#zh-Hant" lang="zh-Hant">繁體中文</a> · <a href="#es" lang="es">Español</a></nav></noscript>
+<div id="ko" lang="ko" class="frame support" data-title="고객지원 · 콤보삼겹살"><header><div class="brand"><svg viewBox="0 0 148 132" width="45" height="40" fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="round" aria-hidden="true"><path d="M36 44Q22 36 18 13C35 12 51 17 58 26C70 23 80 23 91 26C101 16 108 12 130 13Q126 36 112 44C150 89 122 121 74 121S-2 89 36 44Z"/><ellipse cx="74" cy="87" rx="28" ry="18" fill="currentColor" stroke-width="3"/><path d="M64.5 82v9m19-9v9" stroke="#fcf8ec" stroke-width="8" stroke-linecap="round"/><path d="M45 52l15 6m28 0 15-6" stroke-width="9" stroke-linecap="round"/></svg>
+<span>콤보삼겹살</span></div><label class="switch"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20"/></svg><select aria-label="언어"><option value="ko" lang="ko" selected>한국어</option><option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option><option value="zh-Hans" lang="zh-Hans">简体中文</option><option value="zh-Hant" lang="zh-Hant">繁體中文</option><option value="es" lang="es">Español</option></select></label></header><main><div class="hero"><div><span class="eyebrow">이메일로 문의하기</span><h1>고객지원</h1><a class="mail" href="mailto:gday311@gmail.com"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg><span>gday311@gmail.com</span></a><p>기기 종류와 게임 언어, 언제 어떤 일이 있었는지 알려 주세요. 비밀번호, 결제 정보, 재접속 키는 보내지 마세요.</p></div><svg viewBox="0 0 336 224" fill="none" aria-hidden="true" class="grill" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(-6 171 125)">
+<path d="M22 145L259 129L312 164L307 184L71 204L22 168Z" fill="#0c392e"/>
+<path d="M26 145L260 133L306 166L303 179L75 198L27 164Z" fill="#f2542d"/>
+<path d="M28 122L66 153L70 193L28 165Z" fill="#c73921" stroke="#0c392e" stroke-width="5"/>
+<path d="M64 82L255 75Q266 73 275 86L305 149Q309 160 297 163L78 176Q69 178 61 171L25 138Q19 132 26 125Z" fill="#fff7da" stroke="#123d31" stroke-width="6"/>
+<path d="M207 83L253 81Q263 81 267 92L293 148Q297 155 289 156L246 159L236 143Z" fill="#e6b65b"/>
+<path d="M243 92L265 145M275 150L255 104" stroke="#164336" stroke-width="4"/>
+<path d="M69 158Q130 180 220 146L230 141L230 125L81 129Z" fill="#194339"/>
+<path d="M86 145L92 157M105 149L110 161M128 149L133 162M152 148L157 161M179 144L184 156M201 138L206 149" stroke="#89e2db" stroke-width="7"/>
+<path d="M40 99Q43 89 56 87L184 75Q201 73 208 80L239 121Q246 132 222 135L77 149Q61 149 57 138L36 112Z" fill="#183e31" stroke="#0c392e" stroke-width="6"/>
+<path d="M45 103L63 92L188 81L224 120L66 136ZM75 93L96 129M109 90L131 128M141 87L164 123M176 84L197 117" stroke="#5c8a70" stroke-width="4"/>
+<g fill="#ffb548" stroke="#113b2f" stroke-width="4"><path d="M72 102L155 93L172 112L86 123Z"/><path d="M90 126L180 116L190 126L100 138Z"/></g>
+<path d="M89 101L102 117M109 99L122 115M129 97L142 113M150 96L163 111M115 126L123 135M138 124L146 132M161 121L169 129" stroke="#ae4b23" stroke-width="4"/>
+<path d="M236 168L278 166L285 178L242 183Z" fill="#143e33"/><circle cx="260" cy="174" r="15" fill="#fbf1d8" stroke="#10382d" stroke-width="5"/><path d="M252 181L268 166" stroke="#143e33" stroke-width="7"/>
+<path d="M97 186L119 184M128 184L144 183" stroke="#792a20" stroke-width="4"/>
+</g>
+<g transform="rotate(-18 155 55)" stroke="#153d30" stroke-width="5"><path d="M103 40Q134 35 151 42Q175 49 196 48L201 74Q180 76 157 70Q131 64 106 69Z" fill="#f86d47"/><path d="M108 52Q132 47 156 54Q179 61 195 60" stroke="#ffe9c3" stroke-width="7"/><path d="M180 45L255 37Q265 36 266 43Q267 51 257 51L191 60" fill="#f9dda7"/><path d="M184 53L256 44" stroke-width="3"/></g>
+<g stroke="#165842" stroke-width="5"><path d="M72 72C86 61 56 56 72 39M54 79C65 70 42 62 53 52"/></g>
+<path d="M245 47L252 26M260 55L280 43M266 69L288 71" stroke="#dc4425" stroke-width="5"/>
+</svg>
+</div><section class="faq"><h2>자주 묻는 질문</h2><div class="questions"><details><summary>코인과 외형을 다른 기기로 옮길 수 있나요?</summary><div class="answer"><p>코인과 보유·장착한 외형은 현재 기기에만 저장됩니다. 다른 기기로 옮길 수 없고 앱을 삭제하면 함께 사라집니다. 게임 안에서 대전 기록만 지우면 코인과 외형은 그대로 남습니다.</p></div></details>
+<details><summary>무엇을 구매할 수 있나요?</summary><div class="answer"><p>게임은 한 번 구매합니다. 앱 안에서 별도로 살 수 있는 상품은 소모품 ‘엑설런트 코인 100개’ 한 가지이며, 결제는 Apple이 처리합니다. 코인으로 버너와 불판 외형을 바꿀 수 있고, 어느 외형을 써도 성능은 같습니다.</p></div></details>
+<details><summary>친구와 대전하려면 어떻게 하나요?</summary><div class="answer"><p>친선전에서 방 번호로 만나세요. 친선전은 등급에 영향을 주지 않습니다. 랭크전은 상대를 자동으로 찾고 경기 결과를 등급에 반영합니다. iPhone·iPad와 PC는 대전 상대가 구분됩니다. 연결할 수 없다면 스크린 타임에서 멀티플레이어 게임을 허용했는지 확인해 주세요.</p></div></details>
+<details><summary>대전 중 연결이 끊겼어요.</summary><div class="answer"><p>바로 다시 접속해 주세요. 경기 중에는 10초, 방에서 기다릴 때는 60초 동안 자리를 유지합니다.</p></div></details>
+<details><summary>대전 이름은 누가 볼 수 있나요?</summary><div class="answer"><p>상대와 대전 랭킹을 보는 사람에게 공개됩니다. 처음 한 번 Game Center 별명을 쓸지 묻습니다. 운영자가 이름을 잠근 경우를 제외하고 대전 화면에서 자동 이름으로 바꿀 수 있습니다. 별명에 실명을 쓰지 마세요.</p></div></details>
+<details><summary>불쾌한 이름을 신고하거나 숨기려면요?</summary><div class="answer"><p>경기 전 고르기 화면의 상대 카드, 결과 화면의 ‘신고·숨기기’, 대전 랭킹의 해당 선수 줄 중 한 곳을 누르세요. 신고한 선수는 ‘숨긴 선수’로 표시되며 다시 만나지 않습니다. 금칙어가 포함된 이름은 서버가 자동 이름으로 바꿉니다. 대전 이름과 시각을 적어 이메일로 신고해도 됩니다.</p></div></details>
+<details><summary>대전 기록은 어떻게 지우나요?</summary><div class="answer"><p>대전 첫 화면 오른쪽 아래 ‘기록 지우기’를 누르고 확인하세요. 등급과 전적이 초기화되며 되돌릴 수 없습니다. 기기에 저장한 코인과 외형은 남습니다. 이미 앱을 삭제했다면 대전 이름과 마지막으로 대전한 대략적인 시각을 이메일로 알려 주세요.</p></div></details>
+<details><summary>결제에 문제가 생기면 어떻게 하나요?</summary><div class="answer"><p>결제한 시각과 게임에 표시된 내용을 알려 주세요. 카드 정보는 보내지 마세요. Apple을 통한 구매의 환불은 Apple에 요청할 수 있습니다.</p><a rel="noreferrer" class="out" href="https://reportaproblem.apple.com/">Apple에 환불 요청하기</a></div></details>
+</div></section></main><footer class="foot"><span>운영사　<strong lang="ko">티에이치구공소프트</strong></span><a class="next" href="privacy.html?lang=ko#ko">개인정보 처리방침</a><a href="#ko">맨 위로 ↑</a></footer></div>
+<div id="en" lang="en" class="frame support" data-title="Support · Combo Samgyeopsal"><header><div class="brand"><svg viewBox="0 0 148 132" width="45" height="40" fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="round" aria-hidden="true"><path d="M36 44Q22 36 18 13C35 12 51 17 58 26C70 23 80 23 91 26C101 16 108 12 130 13Q126 36 112 44C150 89 122 121 74 121S-2 89 36 44Z"/><ellipse cx="74" cy="87" rx="28" ry="18" fill="currentColor" stroke-width="3"/><path d="M64.5 82v9m19-9v9" stroke="#fcf8ec" stroke-width="8" stroke-linecap="round"/><path d="M45 52l15 6m28 0 15-6" stroke-width="9" stroke-linecap="round"/></svg>
+<span>Combo Samgyeopsal</span></div><label class="switch"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20"/></svg><select aria-label="Language"><option value="ko" lang="ko">한국어</option><option value="en" lang="en" selected>English</option><option value="ja" lang="ja">日本語</option><option value="zh-Hans" lang="zh-Hans">简体中文</option><option value="zh-Hant" lang="zh-Hant">繁體中文</option><option value="es" lang="es">Español</option></select></label></header><main><div class="hero"><div><span class="eyebrow">Contact support</span><h1>Support</h1><a class="mail" href="mailto:gday311@gmail.com"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg><span>gday311@gmail.com</span></a><p>Tell us your device model, game language, what happened and roughly when. Please leave out passwords, payment details and reconnection keys.</p></div><svg viewBox="0 0 336 224" fill="none" aria-hidden="true" class="grill" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(-6 171 125)">
+<path d="M22 145L259 129L312 164L307 184L71 204L22 168Z" fill="#0c392e"/>
+<path d="M26 145L260 133L306 166L303 179L75 198L27 164Z" fill="#f2542d"/>
+<path d="M28 122L66 153L70 193L28 165Z" fill="#c73921" stroke="#0c392e" stroke-width="5"/>
+<path d="M64 82L255 75Q266 73 275 86L305 149Q309 160 297 163L78 176Q69 178 61 171L25 138Q19 132 26 125Z" fill="#fff7da" stroke="#123d31" stroke-width="6"/>
+<path d="M207 83L253 81Q263 81 267 92L293 148Q297 155 289 156L246 159L236 143Z" fill="#e6b65b"/>
+<path d="M243 92L265 145M275 150L255 104" stroke="#164336" stroke-width="4"/>
+<path d="M69 158Q130 180 220 146L230 141L230 125L81 129Z" fill="#194339"/>
+<path d="M86 145L92 157M105 149L110 161M128 149L133 162M152 148L157 161M179 144L184 156M201 138L206 149" stroke="#89e2db" stroke-width="7"/>
+<path d="M40 99Q43 89 56 87L184 75Q201 73 208 80L239 121Q246 132 222 135L77 149Q61 149 57 138L36 112Z" fill="#183e31" stroke="#0c392e" stroke-width="6"/>
+<path d="M45 103L63 92L188 81L224 120L66 136ZM75 93L96 129M109 90L131 128M141 87L164 123M176 84L197 117" stroke="#5c8a70" stroke-width="4"/>
+<g fill="#ffb548" stroke="#113b2f" stroke-width="4"><path d="M72 102L155 93L172 112L86 123Z"/><path d="M90 126L180 116L190 126L100 138Z"/></g>
+<path d="M89 101L102 117M109 99L122 115M129 97L142 113M150 96L163 111M115 126L123 135M138 124L146 132M161 121L169 129" stroke="#ae4b23" stroke-width="4"/>
+<path d="M236 168L278 166L285 178L242 183Z" fill="#143e33"/><circle cx="260" cy="174" r="15" fill="#fbf1d8" stroke="#10382d" stroke-width="5"/><path d="M252 181L268 166" stroke="#143e33" stroke-width="7"/>
+<path d="M97 186L119 184M128 184L144 183" stroke="#792a20" stroke-width="4"/>
+</g>
+<g transform="rotate(-18 155 55)" stroke="#153d30" stroke-width="5"><path d="M103 40Q134 35 151 42Q175 49 196 48L201 74Q180 76 157 70Q131 64 106 69Z" fill="#f86d47"/><path d="M108 52Q132 47 156 54Q179 61 195 60" stroke="#ffe9c3" stroke-width="7"/><path d="M180 45L255 37Q265 36 266 43Q267 51 257 51L191 60" fill="#f9dda7"/><path d="M184 53L256 44" stroke-width="3"/></g>
+<g stroke="#165842" stroke-width="5"><path d="M72 72C86 61 56 56 72 39M54 79C65 70 42 62 53 52"/></g>
+<path d="M245 47L252 26M260 55L280 43M266 69L288 71" stroke="#dc4425" stroke-width="5"/>
+</svg>
+</div><section class="faq"><h2>Frequently asked questions</h2><div class="questions"><details><summary>Where are my coins and items?</summary><div class="answer"><p>Coins, owned items and equipped looks are saved on this device. They do not transfer to a new device. Deleting the app removes them. Deleting your online record does not.</p></div></details>
+<details><summary>What can I buy?</summary><div class="answer"><p>The game is a one-time purchase. Its only in-app purchase is a consumable pack of 100 Excellent Coins, billed by Apple. Exchange coins for different burners and grills. All looks perform alike.</p></div></details>
+<details><summary>How do I join a match?</summary><div class="answer"><p>Use FRIENDLY with a room number to play without changing your rank. RANKED matches you automatically and affects your rank. iPhone and iPad players share a pool separate from PC players. Check that Screen Time allows multiplayer games.</p></div></details>
+<details><summary>What if I lose my connection?</summary><div class="answer"><p>Reconnect as soon as you can. The game holds your spot for 10 seconds during a match and 60 seconds while waiting in a room.</p></div></details>
+<details><summary>Who sees my player name?</summary><div class="answer"><p>Opponents and people viewing the rankings can see it. The game asks once whether to use your Game Center nickname. You can switch back to an automatic name on the versus screen unless a moderator has locked your name. Avoid using your real name.</p></div></details>
+<details><summary>How do I report or hide someone?</summary><div class="answer"><p>Tap their card before the match, choose Report · Hide in the results, or tap their row in the rankings. Reporting also hides the player and prevents future pairings. The server replaces filtered names automatically. You can also email the name and time.</p></div></details>
+<details><summary>How do I delete my online record?</summary><div class="answer"><p>Choose DELETE RECORD at the bottom right of the first versus screen and confirm. This resets your rank and match history permanently. Your coins and looks stay on the device. If you have removed the app, email your player name and approximate time of your last match.</p></div></details>
+<details><summary>What should I send about a purchase problem?</summary><div class="answer"><p>Tell us when it happened and what the game showed. Do not send card details. For an Apple purchase refund, use Apple’s refund request page.</p><a rel="noreferrer" class="out" href="https://reportaproblem.apple.com/">Request a refund from Apple</a></div></details>
+</div></section></main><footer class="foot"><span>Provided by　<strong lang="ko">티에이치구공소프트</strong></span><a class="next" href="privacy.html?lang=en#en">Privacy Policy</a><a href="#en">Back to top ↑</a></footer></div>
+<div id="ja" lang="ja" class="frame support" data-title="サポート · コンボサムギョプサル"><header><div class="brand"><svg viewBox="0 0 148 132" width="45" height="40" fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="round" aria-hidden="true"><path d="M36 44Q22 36 18 13C35 12 51 17 58 26C70 23 80 23 91 26C101 16 108 12 130 13Q126 36 112 44C150 89 122 121 74 121S-2 89 36 44Z"/><ellipse cx="74" cy="87" rx="28" ry="18" fill="currentColor" stroke-width="3"/><path d="M64.5 82v9m19-9v9" stroke="#fcf8ec" stroke-width="8" stroke-linecap="round"/><path d="M45 52l15 6m28 0 15-6" stroke-width="9" stroke-linecap="round"/></svg>
+<span>コンボサムギョプサル</span></div><label class="switch"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20"/></svg><select aria-label="言語"><option value="ko" lang="ko">한국어</option><option value="en" lang="en">English</option><option value="ja" lang="ja" selected>日本語</option><option value="zh-Hans" lang="zh-Hans">简体中文</option><option value="zh-Hant" lang="zh-Hant">繁體中文</option><option value="es" lang="es">Español</option></select></label></header><main><div class="hero"><div><span class="eyebrow">お問い合わせ</span><h1>サポート</h1><a class="mail" href="mailto:gday311@gmail.com"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg><span>gday311@gmail.com</span></a><p>端末の機種、ゲームの表示言語、何が起きたか、おおよその日時をお知らせください。パスワード、決済情報、再接続キーは送らないでください。</p></div><svg viewBox="0 0 336 224" fill="none" aria-hidden="true" class="grill" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(-6 171 125)">
+<path d="M22 145L259 129L312 164L307 184L71 204L22 168Z" fill="#0c392e"/>
+<path d="M26 145L260 133L306 166L303 179L75 198L27 164Z" fill="#f2542d"/>
+<path d="M28 122L66 153L70 193L28 165Z" fill="#c73921" stroke="#0c392e" stroke-width="5"/>
+<path d="M64 82L255 75Q266 73 275 86L305 149Q309 160 297 163L78 176Q69 178 61 171L25 138Q19 132 26 125Z" fill="#fff7da" stroke="#123d31" stroke-width="6"/>
+<path d="M207 83L253 81Q263 81 267 92L293 148Q297 155 289 156L246 159L236 143Z" fill="#e6b65b"/>
+<path d="M243 92L265 145M275 150L255 104" stroke="#164336" stroke-width="4"/>
+<path d="M69 158Q130 180 220 146L230 141L230 125L81 129Z" fill="#194339"/>
+<path d="M86 145L92 157M105 149L110 161M128 149L133 162M152 148L157 161M179 144L184 156M201 138L206 149" stroke="#89e2db" stroke-width="7"/>
+<path d="M40 99Q43 89 56 87L184 75Q201 73 208 80L239 121Q246 132 222 135L77 149Q61 149 57 138L36 112Z" fill="#183e31" stroke="#0c392e" stroke-width="6"/>
+<path d="M45 103L63 92L188 81L224 120L66 136ZM75 93L96 129M109 90L131 128M141 87L164 123M176 84L197 117" stroke="#5c8a70" stroke-width="4"/>
+<g fill="#ffb548" stroke="#113b2f" stroke-width="4"><path d="M72 102L155 93L172 112L86 123Z"/><path d="M90 126L180 116L190 126L100 138Z"/></g>
+<path d="M89 101L102 117M109 99L122 115M129 97L142 113M150 96L163 111M115 126L123 135M138 124L146 132M161 121L169 129" stroke="#ae4b23" stroke-width="4"/>
+<path d="M236 168L278 166L285 178L242 183Z" fill="#143e33"/><circle cx="260" cy="174" r="15" fill="#fbf1d8" stroke="#10382d" stroke-width="5"/><path d="M252 181L268 166" stroke="#143e33" stroke-width="7"/>
+<path d="M97 186L119 184M128 184L144 183" stroke="#792a20" stroke-width="4"/>
+</g>
+<g transform="rotate(-18 155 55)" stroke="#153d30" stroke-width="5"><path d="M103 40Q134 35 151 42Q175 49 196 48L201 74Q180 76 157 70Q131 64 106 69Z" fill="#f86d47"/><path d="M108 52Q132 47 156 54Q179 61 195 60" stroke="#ffe9c3" stroke-width="7"/><path d="M180 45L255 37Q265 36 266 43Q267 51 257 51L191 60" fill="#f9dda7"/><path d="M184 53L256 44" stroke-width="3"/></g>
+<g stroke="#165842" stroke-width="5"><path d="M72 72C86 61 56 56 72 39M54 79C65 70 42 62 53 52"/></g>
+<path d="M245 47L252 26M260 55L280 43M266 69L288 71" stroke="#dc4425" stroke-width="5"/>
+</svg>
+</div><section class="faq"><h2>よくあるご質問</h2><div class="questions"><details><summary>コインやアイテムはどこに保存されますか？</summary><div class="answer"><p>コイン、入手したアイテム、使用中の外観は、お使いの端末に保存されます。別の端末には引き継げません。アプリを削除すると失われますが、対戦記録を削除しても残ります。</p></div></details>
+<details><summary>何を購入できますか？</summary><div class="answer"><p>ゲーム本体は買い切りです。アプリ内で購入できるのは、Appleが決済を行う消耗型の「エクセレントコイン100枚」だけです。コインはバーナーや鉄板の外観と交換できます。外観による性能の違いはありません。</p></div></details>
+<details><summary>対戦に参加するには？</summary><div class="answer"><p>「フレンドリー」ではルーム番号を使って対戦します。結果はランクに影響しません。「ランク戦」では対戦相手が自動で決まり、結果がランクに反映されます。iPhoneとiPadのプレイヤー同士で対戦できます。PC版とは対戦できません。スクリーンタイムでマルチプレイヤーゲームが許可されているかご確認ください。</p></div></details>
+<details><summary>接続が切れたらどうすればいいですか？</summary><div class="answer"><p>できるだけ早く再接続してください。対戦中は10秒間、ルームでの待機中は60秒間、参加枠が確保されます。</p></div></details>
+<details><summary>プレイヤー名は誰に見えますか？</summary><div class="answer"><p>対戦相手やランキングを見る人に表示されます。初回に一度だけ、Game Centerのニックネームを使うかどうかをお聞きします。運営者が名前を固定している場合を除き、対戦画面で自動生成の名前に戻せます。本名の使用はお控えください。</p></div></details>
+<details><summary>相手を通報したり非表示にしたりするには？</summary><div class="answer"><p>対戦前の相手のカード、結果画面の「通報・非表示」、ランキングの該当プレイヤーの行のいずれかをタップしてください。通報するとその相手は非表示になり、以後マッチングされません。禁止語を含む名前はサーバーが自動で変更します。相手の名前と日時をメールでお知らせいただくこともできます。</p></div></details>
+<details><summary>対戦記録を削除するには？</summary><div class="answer"><p>対戦メニューの右下にある「記録を削除」をタップし、確認画面で削除を確定してください。ランクと戦績がリセットされ、元には戻せません。コインと外観は端末に残ります。アプリを削除済みの場合は、プレイヤー名と最後に対戦したおおよその日時をメールでお知らせください。</p></div></details>
+<details><summary>購入時に問題が起きた場合、何を伝えればいいですか？</summary><div class="answer"><p>問題が起きた日時と、そのときゲームに表示された内容をお知らせください。カード情報は送らないでください。Appleでの購入に関する返金は、Appleの返金申請ページからお申し込みください。</p><a rel="noreferrer" class="out" href="https://reportaproblem.apple.com/">Appleに返金を申請する</a></div></details>
+</div></section></main><footer class="foot"><span>運営者　<strong lang="ko">티에이치구공소프트</strong></span><a class="next" href="privacy.html?lang=ja#ja">プライバシーポリシー</a><a href="#ja">ページの先頭へ ↑</a></footer></div>
+<div id="zh-Hans" lang="zh-Hans" class="frame support" data-title="游戏支持 · 连击五花肉"><header><div class="brand"><svg viewBox="0 0 148 132" width="45" height="40" fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="round" aria-hidden="true"><path d="M36 44Q22 36 18 13C35 12 51 17 58 26C70 23 80 23 91 26C101 16 108 12 130 13Q126 36 112 44C150 89 122 121 74 121S-2 89 36 44Z"/><ellipse cx="74" cy="87" rx="28" ry="18" fill="currentColor" stroke-width="3"/><path d="M64.5 82v9m19-9v9" stroke="#fcf8ec" stroke-width="8" stroke-linecap="round"/><path d="M45 52l15 6m28 0 15-6" stroke-width="9" stroke-linecap="round"/></svg>
+<span>连击五花肉</span></div><label class="switch"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20"/></svg><select aria-label="语言"><option value="ko" lang="ko">한국어</option><option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option><option value="zh-Hans" lang="zh-Hans" selected>简体中文</option><option value="zh-Hant" lang="zh-Hant">繁體中文</option><option value="es" lang="es">Español</option></select></label></header><main><div class="hero"><div><span class="eyebrow">联系游戏支持</span><h1>游戏支持</h1><a class="mail" href="mailto:gday311@gmail.com"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg><span>gday311@gmail.com</span></a><p>请告诉我们你的设备型号、游戏语言、遇到的问题和大致发生时间。请勿发送密码、支付信息或重连密钥。</p></div><svg viewBox="0 0 336 224" fill="none" aria-hidden="true" class="grill" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(-6 171 125)">
+<path d="M22 145L259 129L312 164L307 184L71 204L22 168Z" fill="#0c392e"/>
+<path d="M26 145L260 133L306 166L303 179L75 198L27 164Z" fill="#f2542d"/>
+<path d="M28 122L66 153L70 193L28 165Z" fill="#c73921" stroke="#0c392e" stroke-width="5"/>
+<path d="M64 82L255 75Q266 73 275 86L305 149Q309 160 297 163L78 176Q69 178 61 171L25 138Q19 132 26 125Z" fill="#fff7da" stroke="#123d31" stroke-width="6"/>
+<path d="M207 83L253 81Q263 81 267 92L293 148Q297 155 289 156L246 159L236 143Z" fill="#e6b65b"/>
+<path d="M243 92L265 145M275 150L255 104" stroke="#164336" stroke-width="4"/>
+<path d="M69 158Q130 180 220 146L230 141L230 125L81 129Z" fill="#194339"/>
+<path d="M86 145L92 157M105 149L110 161M128 149L133 162M152 148L157 161M179 144L184 156M201 138L206 149" stroke="#89e2db" stroke-width="7"/>
+<path d="M40 99Q43 89 56 87L184 75Q201 73 208 80L239 121Q246 132 222 135L77 149Q61 149 57 138L36 112Z" fill="#183e31" stroke="#0c392e" stroke-width="6"/>
+<path d="M45 103L63 92L188 81L224 120L66 136ZM75 93L96 129M109 90L131 128M141 87L164 123M176 84L197 117" stroke="#5c8a70" stroke-width="4"/>
+<g fill="#ffb548" stroke="#113b2f" stroke-width="4"><path d="M72 102L155 93L172 112L86 123Z"/><path d="M90 126L180 116L190 126L100 138Z"/></g>
+<path d="M89 101L102 117M109 99L122 115M129 97L142 113M150 96L163 111M115 126L123 135M138 124L146 132M161 121L169 129" stroke="#ae4b23" stroke-width="4"/>
+<path d="M236 168L278 166L285 178L242 183Z" fill="#143e33"/><circle cx="260" cy="174" r="15" fill="#fbf1d8" stroke="#10382d" stroke-width="5"/><path d="M252 181L268 166" stroke="#143e33" stroke-width="7"/>
+<path d="M97 186L119 184M128 184L144 183" stroke="#792a20" stroke-width="4"/>
+</g>
+<g transform="rotate(-18 155 55)" stroke="#153d30" stroke-width="5"><path d="M103 40Q134 35 151 42Q175 49 196 48L201 74Q180 76 157 70Q131 64 106 69Z" fill="#f86d47"/><path d="M108 52Q132 47 156 54Q179 61 195 60" stroke="#ffe9c3" stroke-width="7"/><path d="M180 45L255 37Q265 36 266 43Q267 51 257 51L191 60" fill="#f9dda7"/><path d="M184 53L256 44" stroke-width="3"/></g>
+<g stroke="#165842" stroke-width="5"><path d="M72 72C86 61 56 56 72 39M54 79C65 70 42 62 53 52"/></g>
+<path d="M245 47L252 26M260 55L280 43M266 69L288 71" stroke="#dc4425" stroke-width="5"/>
+</svg>
+</div><section class="faq"><h2>常见问题</h2><div class="questions"><details><summary>我的硬币和道具保存在哪里？</summary><div class="answer"><p>硬币、已拥有的道具和当前使用的外观都保存在本机，无法转移到新设备。删除 App 会清除这些内容，删除对战记录则不会。</p></div></details>
+<details><summary>游戏里可以购买什么？</summary><div class="answer"><p>游戏本体只需购买一次。唯一的 App 内购买项目是消耗型的“100个优秀币”，由 Apple 收款。硬币可用于兑换不同的炉具和烤盘外观。所有外观的性能都相同。</p></div></details>
+<details><summary>怎么参加对战？</summary><div class="answer"><p>在“友谊赛”中通过房间号对战，不会影响段位。“排位赛”会自动匹配对手，比赛结果会影响段位。iPhone 和 iPad 玩家可以互相匹配，不会与电脑玩家匹配。请检查“屏幕使用时间”设置是否允许多人游戏。</p></div></details>
+<details><summary>对战时掉线了怎么办？</summary><div class="answer"><p>请尽快重新连接。对战过程中掉线，系统会保留你的位置 10 秒。在房间内等候时掉线，则会保留 60 秒。</p></div></details>
+<details><summary>谁能看到我的对战昵称？</summary><div class="answer"><p>对手和查看排行榜的人都能看到。游戏只会询问一次是否使用 Game Center 昵称。只要管理员没有锁定你的昵称，就可以在对战界面切换回自动生成的昵称。请避免使用真实姓名。</p></div></details>
+<details><summary>怎么举报或隐藏其他玩家？</summary><div class="answer"><p>你可以在赛前点按对手的卡片，在结算界面选择“举报·隐藏”，或在排行榜上点按该玩家所在的行。举报后，系统也会隐藏该玩家，不再将你们匹配到一起。服务器会自动替换触发敏感词过滤的昵称。你也可以通过邮件告知我们对方的昵称和事发时间。</p></div></details>
+<details><summary>怎么删除对战记录？</summary><div class="answer"><p>点按对战首页右下角的“删除记录”并确认。段位和战绩将重置，无法恢复。硬币和外观仍保留在本机。如果已删除 App，请发邮件告诉我们你的对战昵称和上次对战的大致时间。</p></div></details>
+<details><summary>购买遇到问题时，需要提供什么？</summary><div class="answer"><p>请告诉我们问题发生的时间和当时游戏显示的内容。请勿发送银行卡信息。如需为通过 Apple 购买的项目申请退款，请前往 Apple 退款申请页面。</p><a rel="noreferrer" class="out" href="https://reportaproblem.apple.com/">向 Apple 申请退款</a></div></details>
+</div></section></main><footer class="foot"><span>运营方　<strong lang="ko">티에이치구공소프트</strong></span><a class="next" href="privacy.html?lang=zh-Hans#zh-Hans">隐私政策</a><a href="#zh-Hans">返回顶部 ↑</a></footer></div>
+<div id="zh-Hant" lang="zh-Hant" class="frame support" data-title="遊戲支援 · 連擊五花肉"><header><div class="brand"><svg viewBox="0 0 148 132" width="45" height="40" fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="round" aria-hidden="true"><path d="M36 44Q22 36 18 13C35 12 51 17 58 26C70 23 80 23 91 26C101 16 108 12 130 13Q126 36 112 44C150 89 122 121 74 121S-2 89 36 44Z"/><ellipse cx="74" cy="87" rx="28" ry="18" fill="currentColor" stroke-width="3"/><path d="M64.5 82v9m19-9v9" stroke="#fcf8ec" stroke-width="8" stroke-linecap="round"/><path d="M45 52l15 6m28 0 15-6" stroke-width="9" stroke-linecap="round"/></svg>
+<span>連擊五花肉</span></div><label class="switch"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20"/></svg><select aria-label="語言"><option value="ko" lang="ko">한국어</option><option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option><option value="zh-Hans" lang="zh-Hans">简体中文</option><option value="zh-Hant" lang="zh-Hant" selected>繁體中文</option><option value="es" lang="es">Español</option></select></label></header><main><div class="hero"><div><span class="eyebrow">聯絡遊戲客服</span><h1>遊戲支援</h1><a class="mail" href="mailto:gday311@gmail.com"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg><span>gday311@gmail.com</span></a><p>請告訴我們你的裝置機型、遊戲語言、遇到的問題和大致發生時間。請勿提供密碼、付款資訊或重新連線金鑰。</p></div><svg viewBox="0 0 336 224" fill="none" aria-hidden="true" class="grill" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(-6 171 125)">
+<path d="M22 145L259 129L312 164L307 184L71 204L22 168Z" fill="#0c392e"/>
+<path d="M26 145L260 133L306 166L303 179L75 198L27 164Z" fill="#f2542d"/>
+<path d="M28 122L66 153L70 193L28 165Z" fill="#c73921" stroke="#0c392e" stroke-width="5"/>
+<path d="M64 82L255 75Q266 73 275 86L305 149Q309 160 297 163L78 176Q69 178 61 171L25 138Q19 132 26 125Z" fill="#fff7da" stroke="#123d31" stroke-width="6"/>
+<path d="M207 83L253 81Q263 81 267 92L293 148Q297 155 289 156L246 159L236 143Z" fill="#e6b65b"/>
+<path d="M243 92L265 145M275 150L255 104" stroke="#164336" stroke-width="4"/>
+<path d="M69 158Q130 180 220 146L230 141L230 125L81 129Z" fill="#194339"/>
+<path d="M86 145L92 157M105 149L110 161M128 149L133 162M152 148L157 161M179 144L184 156M201 138L206 149" stroke="#89e2db" stroke-width="7"/>
+<path d="M40 99Q43 89 56 87L184 75Q201 73 208 80L239 121Q246 132 222 135L77 149Q61 149 57 138L36 112Z" fill="#183e31" stroke="#0c392e" stroke-width="6"/>
+<path d="M45 103L63 92L188 81L224 120L66 136ZM75 93L96 129M109 90L131 128M141 87L164 123M176 84L197 117" stroke="#5c8a70" stroke-width="4"/>
+<g fill="#ffb548" stroke="#113b2f" stroke-width="4"><path d="M72 102L155 93L172 112L86 123Z"/><path d="M90 126L180 116L190 126L100 138Z"/></g>
+<path d="M89 101L102 117M109 99L122 115M129 97L142 113M150 96L163 111M115 126L123 135M138 124L146 132M161 121L169 129" stroke="#ae4b23" stroke-width="4"/>
+<path d="M236 168L278 166L285 178L242 183Z" fill="#143e33"/><circle cx="260" cy="174" r="15" fill="#fbf1d8" stroke="#10382d" stroke-width="5"/><path d="M252 181L268 166" stroke="#143e33" stroke-width="7"/>
+<path d="M97 186L119 184M128 184L144 183" stroke="#792a20" stroke-width="4"/>
+</g>
+<g transform="rotate(-18 155 55)" stroke="#153d30" stroke-width="5"><path d="M103 40Q134 35 151 42Q175 49 196 48L201 74Q180 76 157 70Q131 64 106 69Z" fill="#f86d47"/><path d="M108 52Q132 47 156 54Q179 61 195 60" stroke="#ffe9c3" stroke-width="7"/><path d="M180 45L255 37Q265 36 266 43Q267 51 257 51L191 60" fill="#f9dda7"/><path d="M184 53L256 44" stroke-width="3"/></g>
+<g stroke="#165842" stroke-width="5"><path d="M72 72C86 61 56 56 72 39M54 79C65 70 42 62 53 52"/></g>
+<path d="M245 47L252 26M260 55L280 43M266 69L288 71" stroke="#dc4425" stroke-width="5"/>
+</svg>
+</div><section class="faq"><h2>常見問題</h2><div class="questions"><details><summary>我的硬幣和道具存在哪裡？</summary><div class="answer"><p>硬幣、擁有的道具和目前使用的外觀都儲存在這部裝置上，無法移轉到新裝置。刪除 App 會一併清除這些內容，刪除對戰紀錄則不會。</p></div></details>
+<details><summary>遊戲裡可以購買什麼？</summary><div class="answer"><p>遊戲本體只需購買一次。唯一的 App 內購買項目是消耗型的「100個優秀幣」，由 Apple 收費。你可以用硬幣兌換不同的爐具和烤盤外觀。所有外觀的效能都相同。</p></div></details>
+<details><summary>如何參加對戰？</summary><div class="answer"><p>在「友誼賽」中透過房號對戰，不會影響段位。「排位賽」會自動配對，對戰結果會影響段位。iPhone 和 iPad 玩家可以互相配對，不會與電腦玩家配對。請確認「螢幕使用時間」設定允許多人遊戲。</p></div></details>
+<details><summary>對戰時斷線了怎麼辦？</summary><div class="answer"><p>請盡快重新連線。對戰中斷線，系統會為你保留位置 10 秒。在房間內等候時斷線，則會保留 60 秒。</p></div></details>
+<details><summary>誰看得到我的對戰暱稱？</summary><div class="answer"><p>對手和查看排行榜的人都看得到。遊戲只會詢問一次是否使用 Game Center 暱稱。只要管理員沒有鎖定你的暱稱，就可以在對戰畫面改回自動產生的暱稱。請避免使用真實姓名。</p></div></details>
+<details><summary>如何檢舉或隱藏其他玩家？</summary><div class="answer"><p>你可以在賽前點一下對手的卡片，在結算畫面選取「檢舉·隱藏」，或在排行榜上點一下該玩家的欄位。檢舉後，系統也會隱藏該玩家，不再將你們配對。伺服器會自動替換含有禁用詞的暱稱。也可以來信告訴我們對方的暱稱和事發時間。</p></div></details>
+<details><summary>如何刪除對戰紀錄？</summary><div class="answer"><p>點一下對戰首頁右下角的「刪除紀錄」並確認。段位和戰績會重設，且無法復原。硬幣和外觀會留在裝置上。如果你已刪除 App，請來信告訴我們你的對戰暱稱和上次對戰的大致時間。</p></div></details>
+<details><summary>購買時遇到問題，需要提供什麼？</summary><div class="answer"><p>請告訴我們問題發生的時間和當時遊戲顯示的內容。請勿提供信用卡或簽帳卡資料。如需為透過 Apple 購買的項目申請退款，請前往 Apple 的退款申請頁面。</p><a rel="noreferrer" class="out" href="https://reportaproblem.apple.com/">向 Apple 申請退款</a></div></details>
+</div></section></main><footer class="foot"><span>營運商　<strong lang="ko">티에이치구공소프트</strong></span><a class="next" href="privacy.html?lang=zh-Hant#zh-Hant">隱私權政策</a><a href="#zh-Hant">回到頁首 ↑</a></footer></div>
+<div id="es" lang="es" class="frame support" data-title="Soporte · Combo Samgyeopsal"><header><div class="brand"><svg viewBox="0 0 148 132" width="45" height="40" fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="round" aria-hidden="true"><path d="M36 44Q22 36 18 13C35 12 51 17 58 26C70 23 80 23 91 26C101 16 108 12 130 13Q126 36 112 44C150 89 122 121 74 121S-2 89 36 44Z"/><ellipse cx="74" cy="87" rx="28" ry="18" fill="currentColor" stroke-width="3"/><path d="M64.5 82v9m19-9v9" stroke="#fcf8ec" stroke-width="8" stroke-linecap="round"/><path d="M45 52l15 6m28 0 15-6" stroke-width="9" stroke-linecap="round"/></svg>
+<span>Combo Samgyeopsal</span></div><label class="switch"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20"/></svg><select aria-label="Idioma"><option value="ko" lang="ko">한국어</option><option value="en" lang="en">English</option><option value="ja" lang="ja">日本語</option><option value="zh-Hans" lang="zh-Hans">简体中文</option><option value="zh-Hant" lang="zh-Hant">繁體中文</option><option value="es" lang="es" selected>Español</option></select></label></header><main><div class="hero"><div><span class="eyebrow">Contactar con soporte</span><h1>Soporte</h1><a class="mail" href="mailto:gday311@gmail.com"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg><span>gday311@gmail.com</span></a><p>Indícanos el modelo de tu dispositivo, el idioma del juego, qué ocurrió y cuándo, aunque sea de forma aproximada. No incluyas contraseñas, datos de pago ni claves de reconexión.</p></div><svg viewBox="0 0 336 224" fill="none" aria-hidden="true" class="grill" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(-6 171 125)">
+<path d="M22 145L259 129L312 164L307 184L71 204L22 168Z" fill="#0c392e"/>
+<path d="M26 145L260 133L306 166L303 179L75 198L27 164Z" fill="#f2542d"/>
+<path d="M28 122L66 153L70 193L28 165Z" fill="#c73921" stroke="#0c392e" stroke-width="5"/>
+<path d="M64 82L255 75Q266 73 275 86L305 149Q309 160 297 163L78 176Q69 178 61 171L25 138Q19 132 26 125Z" fill="#fff7da" stroke="#123d31" stroke-width="6"/>
+<path d="M207 83L253 81Q263 81 267 92L293 148Q297 155 289 156L246 159L236 143Z" fill="#e6b65b"/>
+<path d="M243 92L265 145M275 150L255 104" stroke="#164336" stroke-width="4"/>
+<path d="M69 158Q130 180 220 146L230 141L230 125L81 129Z" fill="#194339"/>
+<path d="M86 145L92 157M105 149L110 161M128 149L133 162M152 148L157 161M179 144L184 156M201 138L206 149" stroke="#89e2db" stroke-width="7"/>
+<path d="M40 99Q43 89 56 87L184 75Q201 73 208 80L239 121Q246 132 222 135L77 149Q61 149 57 138L36 112Z" fill="#183e31" stroke="#0c392e" stroke-width="6"/>
+<path d="M45 103L63 92L188 81L224 120L66 136ZM75 93L96 129M109 90L131 128M141 87L164 123M176 84L197 117" stroke="#5c8a70" stroke-width="4"/>
+<g fill="#ffb548" stroke="#113b2f" stroke-width="4"><path d="M72 102L155 93L172 112L86 123Z"/><path d="M90 126L180 116L190 126L100 138Z"/></g>
+<path d="M89 101L102 117M109 99L122 115M129 97L142 113M150 96L163 111M115 126L123 135M138 124L146 132M161 121L169 129" stroke="#ae4b23" stroke-width="4"/>
+<path d="M236 168L278 166L285 178L242 183Z" fill="#143e33"/><circle cx="260" cy="174" r="15" fill="#fbf1d8" stroke="#10382d" stroke-width="5"/><path d="M252 181L268 166" stroke="#143e33" stroke-width="7"/>
+<path d="M97 186L119 184M128 184L144 183" stroke="#792a20" stroke-width="4"/>
+</g>
+<g transform="rotate(-18 155 55)" stroke="#153d30" stroke-width="5"><path d="M103 40Q134 35 151 42Q175 49 196 48L201 74Q180 76 157 70Q131 64 106 69Z" fill="#f86d47"/><path d="M108 52Q132 47 156 54Q179 61 195 60" stroke="#ffe9c3" stroke-width="7"/><path d="M180 45L255 37Q265 36 266 43Q267 51 257 51L191 60" fill="#f9dda7"/><path d="M184 53L256 44" stroke-width="3"/></g>
+<g stroke="#165842" stroke-width="5"><path d="M72 72C86 61 56 56 72 39M54 79C65 70 42 62 53 52"/></g>
+<path d="M245 47L252 26M260 55L280 43M266 69L288 71" stroke="#dc4425" stroke-width="5"/>
+</svg>
+</div><section class="faq"><h2>Preguntas frecuentes</h2><div class="questions"><details><summary>¿Dónde se guardan mis monedas y objetos?</summary><div class="answer"><p>Las monedas, los objetos que has conseguido y los aspectos que usas se guardan en este dispositivo. No se transfieren a otro. Si eliminas la app, los perderás. Si solo borras tu historial en línea, los conservarás.</p></div></details>
+<details><summary>¿Qué puedo comprar?</summary><div class="answer"><p>Pagas una sola vez por el juego. La única compra dentro de la app es un paquete consumible de 100 Monedas Excelente. Apple gestiona el cobro. Puedes canjear las monedas por distintos quemadores y parrillas. Solo cambia su aspecto. Todos tienen el mismo rendimiento.</p></div></details>
+<details><summary>¿Cómo me uno a una partida?</summary><div class="answer"><p>Elige AMISTOSO e introduce el número de sala para jugar sin que cambie tu rango. En CLASIFICATORIA, el juego te busca rival automáticamente y el resultado afecta a tu rango. Los jugadores de iPhone y iPad pueden enfrentarse entre sí, pero no a los de PC. Comprueba que Tiempo de uso permita los juegos multijugador.</p></div></details>
+<details><summary>¿Qué pasa si pierdo la conexión?</summary><div class="answer"><p>Vuelve a conectarte cuanto antes. El juego te reserva la plaza durante 10 segundos si la partida está en curso y 60 segundos si estás esperando en una sala.</p></div></details>
+<details><summary>¿Quién puede ver mi nombre de jugador?</summary><div class="answer"><p>Tus rivales y quienes consulten la clasificación. El juego te pregunta una vez si quieres usar tu apodo de Game Center. Puedes volver a usar un nombre automático en la pantalla de duelos, salvo que un moderador haya bloqueado los cambios de nombre. Evita usar tu nombre real.</p></div></details>
+<details><summary>¿Cómo denuncio u oculto a un jugador?</summary><div class="answer"><p>Toca su tarjeta antes de la partida, elige Denunciar · Ocultar en los resultados o toca su fila en la clasificación. Al denunciar a un jugador, también lo ocultas y el juego deja de emparejaros. El servidor sustituye automáticamente los nombres que no pasan el filtro. También puedes enviarnos por correo el nombre y la hora del incidente.</p></div></details>
+<details><summary>¿Cómo borro mi historial en línea?</summary><div class="answer"><p>Pulsa BORRAR DATOS en la esquina inferior derecha de la pantalla inicial de duelos y confirma. Tu rango y tu historial de partidas se reiniciarán. Esta acción es irreversible. Las monedas y los aspectos se conservarán en tu dispositivo. Si ya has eliminado la app, escríbenos por correo con tu nombre de jugador y la fecha y hora aproximadas de tu última partida.</p></div></details>
+<details><summary>¿Cómo comunico un problema con una compra?</summary><div class="answer"><p>Indícanos cuándo ocurrió y qué aparecía en la pantalla del juego. No nos envíes los datos de tu tarjeta. Para pedir el reembolso de una compra a Apple, utiliza su página de solicitudes de reembolso.</p><a rel="noreferrer" class="out" href="https://reportaproblem.apple.com/">Solicitar un reembolso a Apple</a></div></details>
+</div></section></main><footer class="foot"><span>Responsable　<strong lang="ko">티에이치구공소프트</strong></span><a class="next" href="privacy.html?lang=es#es">Política de privacidad</a><a href="#es">Volver arriba ↑</a></footer></div>
+<script>(()=>{const panels=[...document.querySelectorAll('.frame')],names=panels.map(p=>p.id);
+function language(){
+ const want=new URLSearchParams(location.search).get('lang'),frag=location.hash.slice(1);
+ const pick=names.find(l=>frag===l||frag.startsWith(l+'-'));
+ if(pick)return pick;
+ if(names.includes(want))return want;
+ for(const tag of (want?[want]:(navigator.languages||[navigator.language]))){
+  const v=tag.toLowerCase().replace('_','-'),b=v.split('-')[0];
+  if(b==='zh')return /-(hant|tw|hk|mo)($|-)/.test(v)?'zh-Hant':'zh-Hans';
+  if(names.includes(b))return b;
+ }
+ return 'en'
+}
+function render(){
+ const l=language();document.documentElement.lang=l;
+ for(const p of panels){p.hidden=p.id!==l;if(!p.hidden){document.title=p.dataset.title;p.querySelector('select').value=l}}
+}
+for(const p of panels)p.querySelector('select').onchange=e=>{const n=e.target.value;const u=new URL(location.href);u.searchParams.set('lang',n);u.hash=n;
+try{history.replaceState(null,'',u.href)}catch(e){location.hash=n}
+render();window.scrollTo(0,0);document.getElementById(n).querySelector('select').focus({preventScroll:true})};
+addEventListener('hashchange',render);addEventListener('pageshow',render);render()})();</script></body></html>
